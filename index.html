@@ -1,0 +1,847 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Sandhiya B — Electrical &amp; Electronics Engineering student, UI/UX designer, and IEEE student leader at Sri Sairam Engineering College.">
+  <meta property="og:title" content="Sandhiya B — Engineering &amp; Design Portfolio">
+  <meta property="og:description" content="Electrical &amp; Electronics Engineering student, UI/UX designer, and IEEE leader working where engineering systems meet thoughtful experiences.">
+  <meta property="og:type" content="website">
+  <title>Sandhiya B — Engineering &amp; Design Portfolio</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230A1628'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='system-ui,sans-serif' font-size='26' font-weight='700' fill='%23FFFFFF'%3ESB%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ==================== NAVIGATION ==================== -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="Sandhiya B — Home">
+        <span class="brand-mark" aria-hidden="true">SB</span>
+        <span class="brand-text">Sandhiya B</span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+          <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+          <li><a href="#experience" class="nav-link" data-section="experience">Experience</a></li>
+          <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+          <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+          <li><a href="#achievements" class="nav-link" data-section="achievements">Achievements</a></li>
+          <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Open navigation menu" aria-controls="site-nav" aria-expanded="false">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+    </div>
+  </header>
+  <div class="nav-backdrop" id="nav-backdrop" hidden></div>
+
+  <main id="main">
+    <!-- ==================== HERO ==================== -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="hero-eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            Electrical &amp; Electronics Engineering &middot; UI/UX Design &middot; IEEE Leadership
+          </p>
+          <h1 class="hero-title">Sandhiya B</h1>
+          <p class="hero-role">Engineer, Designer &amp; Student Leader</p>
+          <p class="hero-summary">
+            Electrical and Electronics Engineering student at <strong>Sri Sairam Engineering College</strong>,
+            working where systems engineering, human-centered design, and collaborative leadership meet.
+          </p>
+
+          <ul class="hero-highlights" aria-label="Key highlights">
+            <li>Chairperson, IEEE DEIS SBC</li>
+            <li>Recording Secretary, IEEE HKN</li>
+            <li>Winner, SAIHACKFEST'25</li>
+          </ul>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">
+              <span>View My Projects</span>
+              <svg class="btn-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 10h12M11 5l5 5-5 5"/>
+              </svg>
+            </a>
+            <button class="btn btn-secondary" type="button" id="resume-btn" data-resume-trigger>
+              <svg class="btn-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M10 3v10m0 0l-4-4m4 4l4-4M4 16h12"/>
+              </svg>
+              <span>Download Resume</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <figure class="portrait-card">
+            <div class="portrait-aspect">
+              <img
+                src="assets/profile-web.jpg"
+                alt="Portrait of Sandhiya B in a navy blazer and white shirt"
+                width="900"
+                height="900"
+                fetchpriority="high"
+                decoding="async"
+              >
+            </div>
+            <figcaption class="portrait-caption">
+              <span class="caption-name">Sandhiya B</span>
+              <span class="caption-meta">Sri Sairam Engineering College</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT ==================== -->
+    <section class="section section-alt" id="about">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-kicker">About</p>
+          <h2 class="section-title">Understanding systems, shaping experiences, leading people.</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-prose reveal">
+            <p class="lead-text">
+              I'm Sandhiya B, an Electrical and Electronics Engineering student at Sri Sairam Engineering College.
+            </p>
+            <p>
+              I'm interested in the full journey of an idea — understanding the engineering system underneath,
+              shaping a clear interface around it, and bringing the right people into the room to move it forward.
+            </p>
+            <p>
+              My work spans electrical systems, renewable energy, research, visual design, and student leadership.
+              Through IEEE roles, hands-on industry training, and competitive problem solving, I aim to turn technical
+              concepts into practical, trustworthy outcomes.
+            </p>
+
+            <div class="values-strip" aria-label="Guiding principles">
+              <div class="value-item">
+                <span class="value-index">01</span>
+                <strong>Think deeply</strong>
+                <span>Start from the system and problem fundamentals.</span>
+              </div>
+              <div class="value-item">
+                <span class="value-index">02</span>
+                <strong>Make clearly</strong>
+                <span>Translate complexity into understandable solutions.</span>
+              </div>
+              <div class="value-item">
+                <span class="value-index">03</span>
+                <strong>Lead kindly</strong>
+                <span>Coordinate teams through clarity and steady service.</span>
+              </div>
+            </div>
+          </div>
+
+          <aside class="profile-summary-card reveal" aria-label="Profile overview">
+            <h3 class="summary-card-title">At a Glance</h3>
+            <dl class="profile-facts">
+              <div class="fact-row">
+                <dt>Institution</dt>
+                <dd>Sri Sairam Engineering College</dd>
+              </div>
+              <div class="fact-row">
+                <dt>Discipline</dt>
+                <dd>Electrical &amp; Electronics Engineering</dd>
+              </div>
+              <div class="fact-row">
+                <dt>Core Interests</dt>
+                <dd>Electrical systems, renewable energy, research, and UI/UX design</dd>
+              </div>
+              <div class="fact-row">
+                <dt>IEEE Involvement</dt>
+                <dd>Chairperson, IEEE DEIS SBC &middot; Recording Secretary, IEEE HKN (Nu Eta Chapter)</dd>
+              </div>
+              <div class="fact-row">
+                <dt>Industry Exposure</dt>
+                <dd>Transformer manufacturing, testing, protection systems &amp; QA at I.P.L. Products</dd>
+              </div>
+            </dl>
+
+            <div class="stats-row">
+              <div class="stat-box">
+                <span class="stat-value">6</span>
+                <span class="stat-label">Skill Domains</span>
+              </div>
+              <div class="stat-box">
+                <span class="stat-value">3</span>
+                <span class="stat-label">Major Projects</span>
+              </div>
+              <div class="stat-box">
+                <span class="stat-value">4</span>
+                <span class="stat-label">Roles &amp; Titles</span>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== EXPERIENCE & LEADERSHIP ==================== -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-kicker">Experience &amp; Leadership</p>
+          <h2 class="section-title">Roles across engineering, industry, and IEEE leadership.</h2>
+          <p class="section-subtitle">
+            Each role has strengthened how I approach technical rigor, team coordination, and execution.
+          </p>
+        </div>
+
+        <ol class="experience-list">
+          <li class="experience-item reveal">
+            <div class="exp-meta">
+              <span class="exp-date">2026 &mdash; Present</span>
+              <span class="badge badge-accent">IEEE Leadership</span>
+            </div>
+            <div class="exp-content">
+              <h3 class="exp-role">Chairperson</h3>
+              <p class="exp-org">IEEE DEIS SBC (Dielectrics &amp; Electrical Insulation Society Student Branch Chapter)</p>
+              <p class="exp-desc">
+                Leading technical and professional development initiatives, organizing workshops, and driving active student engagement across the chapter.
+              </p>
+              <ul class="exp-tags" aria-label="Focus areas">
+                <li>Chapter Leadership</li>
+                <li>Technical Workshops</li>
+                <li>Student Engagement</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="experience-item reveal">
+            <div class="exp-meta">
+              <span class="exp-date">2026 &mdash; Present</span>
+              <span class="badge badge-accent">IEEE Leadership</span>
+            </div>
+            <div class="exp-content">
+              <h3 class="exp-role">Recording Secretary</h3>
+              <p class="exp-org">IEEE HKN &middot; Nu Eta Chapter</p>
+              <p class="exp-desc">
+                Supporting the honor society chapter through structured documentation, coordination, and consistent administrative execution.
+              </p>
+              <ul class="exp-tags" aria-label="Focus areas">
+                <li>Documentation</li>
+                <li>Coordination</li>
+                <li>Administration</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="experience-item reveal">
+            <div class="exp-meta">
+              <span class="exp-date">2026</span>
+              <span class="badge badge-navy">Industry Internship</span>
+            </div>
+            <div class="exp-content">
+              <h3 class="exp-role">Intern</h3>
+              <p class="exp-org">I.P.L. Products</p>
+              <p class="exp-desc">
+                Hands-on experience across transformer manufacturing, testing, protection systems, and quality assurance workflows.
+              </p>
+              <ul class="exp-tags" aria-label="Focus areas">
+                <li>Transformer Manufacturing</li>
+                <li>Testing</li>
+                <li>Protection Systems</li>
+                <li>Quality Assurance</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="experience-item reveal">
+            <div class="exp-meta">
+              <span class="exp-date">2025</span>
+              <span class="badge badge-neutral">Hackathon Milestone</span>
+            </div>
+            <div class="exp-content">
+              <h3 class="exp-role">Winner</h3>
+              <p class="exp-org">SAIHACKFEST'25</p>
+              <p class="exp-desc">
+                Turned a practical software development challenge into a winning outcome, reinforcing a focus on research-led innovation and useful execution.
+              </p>
+              <ul class="exp-tags" aria-label="Focus areas">
+                <li>Software Development</li>
+                <li>Problem Solving</li>
+                <li>Applied Innovation</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ==================== TECHNICAL SKILLS ==================== -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-kicker">Skills &amp; Capabilities</p>
+          <h2 class="section-title">Organized around core engineering, design, and leadership strengths.</h2>
+          <p class="section-subtitle">
+            Only verified capabilities from my academic, project, internship, and leadership work are listed below.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card reveal">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"/>
+                  <polyline points="8 6 2 12 8 18"/>
+                </svg>
+              </span>
+              <h3>Programming &amp; Development</h3>
+            </div>
+            <ul class="skill-points">
+              <li><strong>C Programming</strong> &mdash; Basic programming and problem solving.</li>
+              <li><strong>Arduino IDE</strong> &mdash; Microcontroller programming and hardware control.</li>
+            </ul>
+            <ul class="skill-tags">
+              <li>C Programming</li>
+              <li>Arduino IDE</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+                </svg>
+              </span>
+              <h3>Engineering Tools</h3>
+            </div>
+            <ul class="skill-points">
+              <li><strong>MATLAB</strong> &mdash; Basic modeling, simulation, and analysis.</li>
+              <li><strong>LTSpice</strong> &mdash; Circuit simulation and waveform analysis.</li>
+            </ul>
+            <ul class="skill-tags">
+              <li>MATLAB</li>
+              <li>LTSpice</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="7" y="7" width="10" height="10" rx="1"/>
+                  <path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/>
+                </svg>
+              </span>
+              <h3>Hardware &amp; Embedded Systems</h3>
+            </div>
+            <ul class="skill-points">
+              <li>Basic IoT, automation, and embedded system development.</li>
+              <li>Electronic circuit assembly, testing, and troubleshooting.</li>
+            </ul>
+            <ul class="skill-tags">
+              <li>IoT &amp; Automation</li>
+              <li>Embedded Systems</li>
+              <li>Circuit Assembly &amp; Testing</li>
+              <li>Troubleshooting</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="4" width="18" height="16" rx="2"/>
+                  <path d="M3 9h18M9 20V9"/>
+                </svg>
+              </span>
+              <h3>Design &amp; Productivity Tools</h3>
+            </div>
+            <ul class="skill-points">
+              <li><strong>Figma</strong> &mdash; Designing website layouts &amp; interactive prototypes.</li>
+              <li><strong>Canva</strong> &mdash; Technical presentation and poster design.</li>
+            </ul>
+            <ul class="skill-tags">
+              <li>Figma</li>
+              <li>Canva</li>
+              <li>UI/UX Design</li>
+              <li>Visual Communication</li>
+              <li>Interface Architecture</li>
+              <li>UX Research</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"/>
+                </svg>
+              </span>
+              <h3>Core Engineering Concepts</h3>
+            </div>
+            <ul class="skill-points">
+              <li>Electrical circuits and components.</li>
+              <li>Basic <strong>electronics and embedded system</strong> fundamentals.</li>
+            </ul>
+            <ul class="skill-tags">
+              <li>Circuit Design</li>
+              <li>Power Systems</li>
+              <li>Transformer Engineering</li>
+              <li>Manufacturing &amp; Testing</li>
+              <li>Protection Systems</li>
+              <li>Quality Assurance</li>
+              <li>Renewable Energy Integration</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                  <circle cx="9" cy="7" r="4"/>
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/>
+                </svg>
+              </span>
+              <h3>Research, Leadership &amp; Collaboration</h3>
+            </div>
+            <p class="skill-summary">Approaching open-ended challenges systematically while leading IEEE initiatives and coordinating teams.</p>
+            <ul class="skill-tags">
+              <li>Technical Writing</li>
+              <li>Prototyping</li>
+              <li>Hackathons</li>
+              <li>Interdisciplinary Problem Solving</li>
+              <li>Team Coordination</li>
+              <li>Event Management</li>
+              <li>Strategic Planning</li>
+              <li>Public Speaking</li>
+              <li>Documentation &amp; Administration</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PROJECTS ==================== -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-kicker">Selected Projects</p>
+          <h2 class="section-title">Technical projects across embedded systems, Arduino, and IoT.</h2>
+          <p class="section-subtitle">
+            Click any project to view a structured summary of its focus, scope, and verified details.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card reveal">
+            <div class="project-media" aria-hidden="true">
+              <svg viewBox="0 0 280 175" class="project-illustration">
+                <rect x="0" y="0" width="280" height="175" fill="#0d1b34"/>
+                <g stroke="rgba(148,163,184,0.1)" stroke-width="1">
+                  <line x1="0" y1="35" x2="280" y2="35"/>
+                  <line x1="0" y1="70" x2="280" y2="70"/>
+                  <line x1="0" y1="105" x2="280" y2="105"/>
+                  <line x1="0" y1="140" x2="280" y2="140"/>
+                  <line x1="56" y1="0" x2="56" y2="175"/>
+                  <line x1="112" y1="0" x2="112" y2="175"/>
+                  <line x1="168" y1="0" x2="168" y2="175"/>
+                  <line x1="224" y1="0" x2="224" y2="175"/>
+                </g>
+                <!-- Minimalist smart helmet & contactless wave -->
+                <path d="M88 104c0-25 18-44 43-44 21 0 38 14 42 34l8 12c2 3 0 8-4 8h-34c-6 0-12 6-18 6h-23c-8 0-14-7-14-16z" fill="rgba(59,130,246,0.18)" stroke="#93c5fd" stroke-width="1.6" stroke-linejoin="round"/>
+                <path d="M126 78h40c4 5 7 11 8 18h-44c-6 0-10-4-10-10 0-4 2-8 6-8z" fill="#070d19" stroke="#60a5fa" stroke-width="1.4"/>
+                <path d="M192 78a14 14 0 0 1 0 20" fill="none" stroke="#60a5fa" stroke-width="1.8" stroke-linecap="round"/>
+                <path d="M201 71a24 24 0 0 1 0 34" fill="none" stroke="#93c5fd" stroke-width="1.5" stroke-linecap="round" opacity="0.8"/>
+                <path d="M210 64a34 34 0 0 1 0 48" fill="none" stroke="rgba(147,197,253,0.45)" stroke-width="1.3" stroke-linecap="round"/>
+                <text x="18" y="24" fill="rgba(148,163,184,0.82)" font-family="Inter, sans-serif" font-size="9.5" font-weight="600" letter-spacing="1.2">EMBEDDED / 01</text>
+              </svg>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="badge badge-accent">Completed &middot; Embedded Systems</span>
+              </div>
+              <h3 class="project-title">HelmoPay &mdash; Smart Helmet Payment System</h3>
+              <p class="project-desc">
+                Developed a smart helmet based payment solution integrating embedded systems, sensors and contactless payment technology to enable secure and convenient transactions.
+              </p>
+              <dl class="project-specs">
+                <div>
+                  <dt>Status</dt>
+                  <dd>Developed</dd>
+                </div>
+                <div>
+                  <dt>Tech</dt>
+                  <dd>Embedded Systems, Sensors, Contactless Payment</dd>
+                </div>
+              </dl>
+              <div class="project-actions">
+                <button class="btn-link" type="button" data-project-open="helmopay">
+                  View Details
+                  <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 10h10M11 6l4 4-4 4"/>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-media" aria-hidden="true">
+              <svg viewBox="0 0 280 175" class="project-illustration">
+                <rect x="0" y="0" width="280" height="175" fill="#0a1628"/>
+                <g stroke="rgba(148,163,184,0.09)" stroke-width="1">
+                  <line x1="0" y1="35" x2="280" y2="35"/>
+                  <line x1="0" y1="70" x2="280" y2="70"/>
+                  <line x1="0" y1="105" x2="280" y2="105"/>
+                  <line x1="0" y1="140" x2="280" y2="140"/>
+                </g>
+                <!-- Perspective railway track + sensor pulse -->
+                <g stroke="rgba(148,163,184,0.35)" stroke-width="2" stroke-linecap="round">
+                  <line x1="72" y1="148" x2="208" y2="148"/>
+                  <line x1="84" y1="128" x2="196" y2="128"/>
+                  <line x1="96" y1="110" x2="184" y2="110"/>
+                  <line x1="107" y1="94" x2="173" y2="94"/>
+                  <line x1="117" y1="80" x2="163" y2="80"/>
+                </g>
+                <line x1="92" y1="156" x2="128" y2="66" stroke="#e2e8f0" stroke-width="2.4" stroke-linecap="round"/>
+                <line x1="188" y1="156" x2="152" y2="66" stroke="#e2e8f0" stroke-width="2.4" stroke-linecap="round"/>
+                <!-- Sensor node and contactless waves -->
+                <circle cx="140" cy="60" r="6" fill="#3b82f6"/>
+                <circle cx="140" cy="60" r="14" fill="none" stroke="#60a5fa" stroke-width="1.4" opacity="0.85"/>
+                <circle cx="140" cy="60" r="24" fill="none" stroke="#93c5fd" stroke-width="1.2" stroke-dasharray="4 4" opacity="0.6"/>
+                <text x="18" y="24" fill="rgba(148,163,184,0.82)" font-family="Inter, sans-serif" font-size="9.5" font-weight="600" letter-spacing="1.2">ARDUINO / 02</text>
+              </svg>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="badge badge-accent">Completed &middot; Prototype</span>
+              </div>
+              <h3 class="project-title">Indigenous Contactless Track Monitoring System</h3>
+              <p class="project-desc">
+                Developed an Arduino based railway track monitoring prototype using sensors for condition monitoring, safety enhancement and preventive maintenance.
+              </p>
+              <dl class="project-specs">
+                <div>
+                  <dt>Status</dt>
+                  <dd>Developed prototype</dd>
+                </div>
+                <div>
+                  <dt>Tech</dt>
+                  <dd>Arduino, Sensors, Condition Monitoring</dd>
+                </div>
+              </dl>
+              <div class="project-actions">
+                <button class="btn-link" type="button" data-project-open="track">
+                  View Details
+                  <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 10h10M11 6l4 4-4 4"/>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-media" aria-hidden="true">
+              <svg viewBox="0 0 280 175" class="project-illustration">
+                <rect x="0" y="0" width="280" height="175" fill="#0f2342"/>
+                <g stroke="rgba(148,163,184,0.09)" stroke-width="1">
+                  <line x1="0" y1="35" x2="280" y2="35"/>
+                  <line x1="0" y1="70" x2="280" y2="70"/>
+                  <line x1="0" y1="105" x2="280" y2="105"/>
+                  <line x1="0" y1="140" x2="280" y2="140"/>
+                </g>
+                <!-- Light beam cone -->
+                <polygon points="154,66 108,154 202,154" fill="rgba(96,165,250,0.16)"/>
+                <!-- Street light pole -->
+                <line x1="98" y1="154" x2="196" y2="154" stroke="rgba(148,163,184,0.4)" stroke-width="1.6" stroke-linecap="round"/>
+                <path d="M112 154V66c0-10 8-18 18-18h24" fill="none" stroke="#e2e8f0" stroke-width="2.4" stroke-linecap="round"/>
+                <rect x="142" y="45" width="24" height="8" rx="3" fill="#60a5fa"/>
+                <!-- Subtle IoT signal arcs -->
+                <path d="M174 36a14 14 0 0 1 12 12" fill="none" stroke="#93c5fd" stroke-width="1.5" stroke-linecap="round"/>
+                <path d="M178 27a24 24 0 0 1 20 20" fill="none" stroke="rgba(147,197,253,0.5)" stroke-width="1.3" stroke-linecap="round"/>
+                <text x="18" y="24" fill="rgba(148,163,184,0.82)" font-family="Inter, sans-serif" font-size="9.5" font-weight="600" letter-spacing="1.2">IOT / 03</text>
+              </svg>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="badge badge-navy">Proposed &middot; IoT</span>
+              </div>
+              <h3 class="project-title">Ecolight &ndash; IoT Based Smart Street Lighting</h3>
+              <p class="project-desc">
+                Proposed an IoT enabled street light automation system to optimize lighting schedules, reduce energy consumption and improve energy efficiency.
+              </p>
+              <dl class="project-specs">
+                <div>
+                  <dt>Status</dt>
+                  <dd>Proposed</dd>
+                </div>
+                <div>
+                  <dt>Tech</dt>
+                  <dd>IoT, Lighting Automation, Energy Efficiency</dd>
+                </div>
+              </dl>
+              <div class="project-actions">
+                <button class="btn-link" type="button" data-project-open="ecolight">
+                  View Details
+                  <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 10h10M11 6l4 4-4 4"/>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ACHIEVEMENTS ==================== -->
+    <section class="section section-alt" id="achievements">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-kicker">Key Achievements</p>
+          <h2 class="section-title">Recognitions from hackathons, competitions, and ideathons.</h2>
+        </div>
+
+        <div class="achievements-grid" id="achievements-grid">
+          <article class="achievement-card achievement-featured reveal">
+            <div class="ach-header">
+              <span class="badge badge-accent">Winner &middot; Hackathon</span>
+              <time class="ach-date" datetime="2025">2025</time>
+            </div>
+            <h3>Winner &ndash; SAIHACKFEST 2025</h3>
+            <p class="ach-org">SAIHACKFEST 2025 &middot; Advanced to SIH 2025 Portal</p>
+            <p class="ach-desc">
+              Developed and presented an innovative solution and advanced the idea to the SIH 2025 portal.
+            </p>
+          </article>
+
+          <article class="achievement-card reveal">
+            <div class="ach-header">
+              <span class="badge badge-navy">2nd Place &middot; Competition</span>
+            </div>
+            <h3>PCB Trace &amp; Track Workshop Competition</h3>
+            <p class="ach-org">Workshop Competition &amp; External College Symposiums</p>
+            <p class="ach-desc">
+              Secured 2nd Place in the PCB Trace &amp; Track Workshop Competition and other external college symposiums.
+            </p>
+          </article>
+
+          <article class="achievement-card reveal">
+            <div class="ach-header">
+              <span class="badge badge-neutral">Ideathon Pitch</span>
+            </div>
+            <h3>Ecolight: Optimization of Street Light Timing with IoT Data</h3>
+            <p class="ach-org">First-Year College Ideathon</p>
+            <p class="ach-desc">
+              Pitched the idea &ldquo;Ecolight: Optimization of Street Light Timing with IoT Data&rdquo; during my first-year college ideathon.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT ==================== -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-kicker">Contact</p>
+          <h2 class="section-title">Let's connect.</h2>
+          <p class="section-subtitle">
+            Open to engineering internships, UI/UX collaborations, technical discussions, and IEEE initiatives.
+          </p>
+        </div>
+
+        <div class="contact-layout">
+          <div class="contact-info reveal">
+            <a class="contact-card contact-card-link" href="https://www.linkedin.com/in/sandhiyab22" target="_blank" rel="noreferrer noopener">
+              <div class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="18" height="18" rx="3"/>
+                  <path d="M8 11v5M8 8v.01M12 16v-5m0 2a2.5 2.5 0 0 1 5 0v3"/>
+                </svg>
+              </div>
+              <div class="contact-details">
+                <span class="contact-label">LinkedIn</span>
+                <span class="contact-value">linkedin.com/in/sandhiyab22</span>
+              </div>
+              <svg class="external-arrow" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M6 14L14 6M8 6h6v6"/>
+              </svg>
+            </a>
+
+            <div class="contact-card">
+              <div class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="4" width="20" height="16" rx="2"/>
+                  <path d="M22 6l-10 7L2 6"/>
+                </svg>
+              </div>
+              <div class="contact-details">
+                <span class="contact-label">Email</span>
+                <a class="contact-value" href="mailto:sandhiyamahalakshmi22@gmail.com">sandhiyamahalakshmi22@gmail.com</a>
+              </div>
+              <button class="copy-btn" type="button" data-copy="sandhiyamahalakshmi22@gmail.com" aria-label="Copy email address">
+                Copy
+              </button>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                </svg>
+              </div>
+              <div class="contact-details">
+                <span class="contact-label">Phone</span>
+                <a class="contact-value" href="tel:+919944703637">+91 9944703637</a>
+              </div>
+              <button class="copy-btn" type="button" data-copy="+91 9944703637" aria-label="Copy phone number">
+                Copy
+              </button>
+            </div>
+
+            <a class="contact-card contact-card-link" href="https://github.com/SANDHIYA-032007" target="_blank" rel="noreferrer noopener">
+              <div class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+                </svg>
+              </div>
+              <div class="contact-details">
+                <span class="contact-label">GitHub</span>
+                <span class="contact-value">github.com/SANDHIYA-032007</span>
+              </div>
+              <svg class="external-arrow" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M6 14L14 6M8 6h6v6"/>
+              </svg>
+            </a>
+          </div>
+
+          <form class="contact-form reveal" id="contact-form" novalidate>
+            <h3 class="form-title">Send a message</h3>
+            <p class="form-note">This static site prepares a pre-filled email draft in your default mail client.</p>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="contact-name">Your name</label>
+                <input id="contact-name" name="name" type="text" autocomplete="name" placeholder="Full name" required>
+              </div>
+              <div class="field">
+                <label for="contact-email">Email address</label>
+                <input id="contact-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="contact-subject">Subject</label>
+              <input id="contact-subject" name="subject" type="text" placeholder="Internship, project, or collaboration" required>
+            </div>
+
+            <div class="field">
+              <label for="contact-message">Message</label>
+              <textarea id="contact-message" name="message" rows="5" placeholder="Share a few details about what you have in mind..." required></textarea>
+            </div>
+
+            <div class="form-footer">
+              <button class="btn btn-primary" type="submit">
+                <span>Compose Email</span>
+                <svg class="btn-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M3 10l14-6-6 14-2-6-6-2z"/>
+                </svg>
+              </button>
+              <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="footer-logo">SB</span>
+        <div>
+          <p class="footer-name">Sandhiya B</p>
+          <p class="footer-tagline">Electrical &amp; Electronics Engineering &middot; UI/UX Design &middot; IEEE Leadership</p>
+        </div>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span id="year"></span> Sandhiya B. All rights reserved.</p>
+      <a class="back-to-top" href="#home">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- ==================== PROJECT DETAIL MODAL ==================== -->
+  <div class="modal-overlay" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="project-modal-title" hidden>
+    <div class="modal-panel">
+      <div class="modal-head">
+        <span class="badge badge-accent" id="project-modal-badge">Project</span>
+        <button class="modal-close" type="button" data-modal-close aria-label="Close modal">
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+            <path d="M5 5l10 10M15 5L5 15"/>
+          </svg>
+        </button>
+      </div>
+      <h3 class="modal-title" id="project-modal-title"></h3>
+      <p class="modal-summary" id="project-modal-summary"></p>
+      <dl class="modal-details" id="project-modal-details"></dl>
+      <div class="modal-actions">
+        <a class="btn btn-primary" href="#contact" data-modal-close>Discuss This Project</a>
+        <button class="btn btn-secondary" type="button" data-modal-close>Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== RESUME MODAL ==================== -->
+  <div class="modal-overlay" id="resume-modal" role="dialog" aria-modal="true" aria-labelledby="resume-modal-title" hidden>
+    <div class="modal-panel">
+      <div class="modal-head">
+        <span class="badge badge-navy">Resume</span>
+        <button class="modal-close" type="button" data-modal-close aria-label="Close modal">
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+            <path d="M5 5l10 10M15 5L5 15"/>
+          </svg>
+        </button>
+      </div>
+      <h3 class="modal-title" id="resume-modal-title">Request or Print Resume</h3>
+      <p class="modal-summary">
+        A PDF resume file is not currently attached to this website folder. You can request the latest copy directly by email or print a clean summary of this portfolio.
+      </p>
+      <div class="modal-actions">
+        <a class="btn btn-primary" href="mailto:sandhiyamahalakshmi22@gmail.com?subject=Resume%20Request%20%E2%80%94%20Sandhiya%20B">
+          Request PDF via Email
+        </a>
+        <button class="btn btn-secondary" type="button" id="print-summary-btn">
+          Print Portfolio Summary
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
